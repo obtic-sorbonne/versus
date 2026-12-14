@@ -8,4 +8,5 @@ Version démo en ligne: https://versus-obtic.streamlit.app/
 
 Motasem Alrahabi
 
-Avril, 2026
+## Licence
+MIT © 2026 Motasem Alrahabi
